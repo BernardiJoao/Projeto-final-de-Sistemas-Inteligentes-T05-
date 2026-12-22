@@ -1,0 +1,8 @@
+﻿Explorador;VD;AM;VM;PR;Total;Sobreposição
+EXP_1;1;1;3;2;7;
+EXP_2;3;1;3;3;10;
+EXP_3;2;1;2;1;6;
+EXP_4;3;2;2;2;9;
+EXP_5;0;4;2;1;7;
+Soma (com repetições);9;9;12;9;39;
+Ve (sem repetições);9;7;12;8;36;0,0833
